@@ -1,0 +1,22 @@
+.catalog-page-route .catalog-family-chips[hidden],.catalog-campaign[hidden]{display:none}
+.catalog-page-route .catalog-guide-line{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0;padding:16px;background:#edf3f7}
+.catalog-navigation-toggle{margin-left:auto;border:0;background:transparent;color:#48637b;font:inherit;font-size:12px;cursor:pointer;padding:7px}
+.catalog-navigation-toggle::before{content:'▾';margin-right:7px}.catalog-navigation-toggle[aria-expanded=false]::before{content:'▸'}
+.catalog-page-route .catalog-family-chips{margin:0;border-bottom:0;padding:16px;gap:8px}
+.catalog-page-route .catalog-family-chips a,.catalog-page-route .catalog-family-chips button{display:inline-flex;align-items:center;min-height:36px;padding:8px 13px;border:1px solid #d5e0e8;background:white;border-radius:22px;font-size:12px;color:#425c72;text-decoration:none}
+.catalog-page-route .catalog-family-chips a:hover,.catalog-page-route .catalog-family-chips button:hover{background:#e8f0f7}
+.catalog-page-route .catalog-family-chips [aria-current=page],.catalog-page-route .catalog-family-chips [aria-pressed=true]{background:#235981;color:#fff;border-color:#235981}
+.catalog-campaign{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:4px;margin:0;min-width:0}
+.catalog-campaign a{position:relative;display:block;height:190px;overflow:hidden;background:#082039;min-width:0}
+.catalog-campaign img{width:100%;height:100%;object-fit:cover}.catalog-campaign span{position:absolute;inset:auto 0 0;padding:30px 16px 16px;background:linear-gradient(transparent,#031628e8);color:white;font-size:17px;font-weight:600;line-height:1.3}
+.catalog-campaign:has(a:only-child){grid-template-columns:1fr}.catalog-campaign:has(a:nth-child(2):last-child){grid-template-columns:1fr 1fr}
+.catalog-page-route .catalog-display-controls{margin-top:4px;padding:16px;min-height:64px;border:1px solid #dce5eb;gap:14px}
+.catalog-page-route .catalog-feed-layout{border-top:0}
+.catalog-page-route .catalog-brand-summary{margin:0;padding:12px 16px;background:#edf3f7}
+.catalog-page-route .catalog-brand-summary h1{font-size:20px;margin:0}
+@media(max-width:680px){
+ .catalog-page-route .catalog-guide-line{gap:7px;padding:12px;font-size:12px}.catalog-navigation-toggle{flex-basis:100%;text-align:left;padding-left:0;margin:0}
+ .catalog-page-route .catalog-family-chips{flex-wrap:nowrap;overflow-x:auto;padding:10px;max-width:100%;overscroll-behavior-x:contain}.catalog-family-chips a,.catalog-family-chips button{flex-shrink:0;white-space:nowrap}
+ .catalog-campaign{grid-template-columns:1fr 1fr;gap:4px}.catalog-campaign a{height:115px}.catalog-campaign a:first-child{grid-column:1/-1;height:140px}.catalog-campaign span{font-size:13px;padding:24px 10px 10px}
+ .catalog-page-route .catalog-display-controls{justify-content:flex-start;gap:12px;padding:12px}.catalog-display-controls fieldset{flex-wrap:wrap;font-size:12px;min-width:0}
+}
